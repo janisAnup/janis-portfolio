@@ -1,0 +1,56 @@
+﻿@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply min-h-screen bg-[#070b18] text-slate-100 antialiased;
+
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.018) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.018) 1px, transparent 1px),
+    radial-gradient(
+      circle at 12% 5%,
+      rgba(34, 211, 238, 0.13),
+      transparent 26rem
+    ),
+    radial-gradient(
+      circle at 88% 30%,
+      rgba(139, 92, 246, 0.12),
+      transparent 26rem
+    );
+
+  background-size:
+    48px 48px,
+    48px 48px,
+    auto,
+    auto;
+
+  background-attachment: fixed;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+::selection {
+  background: rgba(34, 211, 238, 0.35);
+  color: white;
+}
+
+@layer components {
+  .eyebrow {
+    @apply text-xs font-bold uppercase tracking-[0.24em] text-cyan-300;
+  }
+
+  .page-title {
+    @apply mt-3 text-4xl font-bold tracking-tight text-white sm:text-5xl;
+  }
+
+  .surface {
+    @apply border border-white/10 bg-slate-900/55 shadow-2xl shadow-black/20 backdrop-blur;
+  }
+}
